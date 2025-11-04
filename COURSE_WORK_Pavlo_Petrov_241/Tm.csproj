@@ -7,8 +7,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{9917F0C5-926C-4C28-B2E1-984516D9DC60}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>COURSE_WORK_Pavlo_Petrov_231</RootNamespace>
-    <AssemblyName>COURSE_WORK_Pavlo_Petrov_231</AssemblyName>
+    <RootNamespace>COURSE_WORK_Pavlo_Petrov_241</RootNamespace>
+    <AssemblyName>COURSE_WORK_Pavlo_Petrov_241</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
